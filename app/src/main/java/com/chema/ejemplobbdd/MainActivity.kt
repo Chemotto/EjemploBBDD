@@ -27,7 +27,7 @@ class MainActivity : AppCompatActivity() {
         // 2. Usamos un lifecycleScope para lanzar una corrutina
         lifecycleScope.launch {
             // 3. Creamos un nuevo usuario
-            val newUser = User(firstName = "Ada", lastName = "Lovelace", age = 36, email = "ada@lovelace.com")
+            val newUser = User(firstName = "Manolo", lastName = "Pato", age = 43, email = "ada@lovelace.com")
             
             // 4. Usamos el DAO para insertarlo en un hilo de fondo
             db.userDao().insert(newUser)
