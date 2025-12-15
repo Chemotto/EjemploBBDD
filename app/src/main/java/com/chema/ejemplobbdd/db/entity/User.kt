@@ -11,16 +11,19 @@ data class User(
     var uid: Int = 0,
 
     @ColumnInfo(name = "first_name")
-    val firstName: String?,
+    var firstName: String? = null,
 
     @ColumnInfo(name = "last_name")
-    val lastName: String?,
+    var lastName: String? = null,
 
     @ColumnInfo(defaultValue = "0")
-    val age: Int,
+    var age: Int = 0,
 
     @ColumnInfo(name = "email", defaultValue = "NULL")
-    val email: String?
+    var email: String? = null,
+
+    @ColumnInfo(name = "created_at")
+    var date: Long = System.currentTimeMillis()
 ) {
     @Ignore
     val fullName: String = "$firstName $lastName"
